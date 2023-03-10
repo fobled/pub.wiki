@@ -1,0 +1,7 @@
+Shenzhen Fobled Lighting ,is a high-tech Manufactuer specialized in design, production, sales of Led lights, which was founded on 2010, over 12 years experience of making led lights.
+
+We professionally producing [LED Flood light](http://www.fobled.com/LED-Flood-Light.html),[LED Tri-proof Light](http://www.fobled.com/LED-Tri-proof-Light.html),[UFO LED HighBay light](http://www.fobled.com/LED-HighBay-Light.html), [linear highbay light](http://www.fobled.com/LED-Linear-High-Bay-Light.html), [LED Track light](http://www.fobled.com/LED-Track-Light.html), [LED Downlight](http://www.fobled.com/LED-Down-Light.html), [LED Panel Light](http://www.fobled.com/LED-Panel-Light.html), [LED Canopy light](http://www.fobled.com/LED-Canopy-Light.html)....etc, Most of our LED lights comply with CE, Rosh, SAA, C-Tick, RCB, CB, TUV, ENEC certificates.
+
+Fobled Lighting aims to continuously improving quality control system, exploring oversea and domestic market with high quality service. We are regular exhibitor of Guangzhou International Lighting Exhibition, Hong Kong International Lighting Exhibition (Autumn Edition), … etc. And, we already built up good cooperation relationship with some reputed distributors and Engineering Company from Europe, Australia, New Zealand, Dubai, Mexico and many other countries.
+
+FOBLED’s progress based on good quality products + reasonable price + Best service !
